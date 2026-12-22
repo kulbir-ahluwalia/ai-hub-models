@@ -1,2 +1,2 @@
 matplotlib==3.10.7
-transformers==5.10.1
+transformers==5.25.0
