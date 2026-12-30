@@ -1,4 +1,4 @@
-Pillow>10,<=11.3.0
+Pillow<=13.0.0,>=13.0.0
 numpydoc==1.9.0
 gdown==5.2.2
 gitpython==3.2.1
